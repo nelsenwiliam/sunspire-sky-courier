@@ -1,3 +1,6 @@
+// Sunspire Sky Courier entrypoint: three sorties over a procedural valley — a dawn ring run,
+// a crosswind canyon courier route, and a storm landing on low fuel. This file packages the
+// static game/ build and its screenshots into the output dossier for the judges.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -43,6 +46,7 @@ try {
     join(out, 'dossier.json'),
     buildDossier(out, caps),
   );
+  console.log('Sunspire Sky Courier dossier packaged: game, screenshots and summary are ready.');
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   // buildDossier stops at its first refusal; print every one, each path with the cap it is over, and exit 1. The
